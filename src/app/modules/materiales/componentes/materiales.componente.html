@@ -1,0 +1,25 @@
+<section class="materiales" id="materiales">
+  <div class="mat-interno">
+    <div class="sec-cabecera revelar">
+      <div>
+        <div class="sec-etiqueta">Materiales premium</div>
+        <h2 class="sec-titulo">Arte en cada<br><em>material</em></h2>
+      </div>
+    </div>
+    <div class="mat-grilla">
+      @for (material of materiales; track material.titulo) {
+        <div class="mat-tarjeta revelar" [class]="'mat-' + material.estilo">
+          <div class="mat-deco"></div><div class="mat-deco2"></div>
+          <span class="mat-icono">{{ material.emoji }}</span>
+          <div class="mat-titulo">{{ material.titulo }}</div>
+          <div class="mat-descripcion">{{ material.descripcion }}</div>
+          <div class="mat-items">
+            @for (item of material.items; track item) {
+              <div class="mat-item">{{ item }}</div>
+            }
+          </div>
+        </div>
+      }
+    </div>
+  </div>
+</section>

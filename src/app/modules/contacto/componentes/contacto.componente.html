@@ -1,0 +1,33 @@
+<section class="contacto" id="contacto">
+  <div class="cont-interno">
+    <div class="cont-izquierda revelar">
+      <div class="sec-etiqueta">Contáctanos</div>
+      <h2 class="sec-titulo">Hablemos y<br><em>hagámoslo realidad</em></h2>
+      <p>Estamos listos para crear el detalle perfecto para ti. Escríbenos y en breve te atendemos con mucho amor.</p>
+      <div class="cont-canales">
+        @for (canal of canales; track canal.valor) {
+          <a [href]="canal.enlace" class="cont-canal" target="_blank" rel="noopener noreferrer">
+            <div class="cont-canal-icono" [style]="canal.estiloIcono || ''">{{ canal.icono }}</div>
+            <div class="cont-canal-info"><label>{{ canal.etiqueta }}</label><span>{{ canal.valor }}</span></div>
+          </a>
+        }
+      </div>
+    </div>
+    <div class="cont-derecha revelar">
+      <div class="redes-grilla">
+        @for (red of redesSociales; track red.nombre) {
+          <a [href]="red.enlace" class="red-tarjeta" [class]="red.clase" target="_blank" rel="noopener noreferrer">
+            <div class="red-icono">{{ red.icono }}</div>
+            <div class="red-nombre">{{ red.nombre }}</div>
+            <div class="red-usuario">{{ red.usuario }}</div>
+            <div class="red-flecha">→</div>
+          </a>
+        }
+      </div>
+      <div class="ubicacion-tarjeta">
+        <div class="ubic-pin">📍</div>
+        <div class="ubic-info"><label>Ubicación</label><span>Cajamarca, Perú</span><p>Atendemos pedidos 100% online a todo el Perú</p></div>
+      </div>
+    </div>
+  </div>
+</section>

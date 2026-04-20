@@ -1,0 +1,26 @@
+<section class="eventos" id="eventos">
+  <div class="eventos-interno">
+    <div class="sec-cabecera revelar">
+      <div>
+        <div class="sec-etiqueta">Recordatorios &amp; Celebraciones</div>
+        <h2 class="sec-titulo">Para cada momento<br><em>especial</em></h2>
+      </div>
+    </div>
+    <div class="eventos-grilla">
+      @for (evento of eventos; track evento.nombre) {
+        <div class="tarjeta-evento revelar" (click)="abrirDetalle(evento)">
+          <div class="tarjeta-evento-interior">
+            <div class="ev-fondo" [style.background]="evento.fondoGradiente">{{ evento.emoji }}</div>
+            <div class="ev-capa"></div>
+            <div class="ev-contenido">
+              <div class="ev-insignia-icono">{{ evento.emoji }}</div>
+              <div class="ev-nombre">{{ evento.nombre }}</div>
+              <div class="ev-descripcion">{{ evento.descripcionCorta }}</div>
+              <span class="ev-flecha">→</span>
+            </div>
+          </div>
+        </div>
+      }
+    </div>
+  </div>
+</section>

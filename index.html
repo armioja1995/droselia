@@ -1,0 +1,1052 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>D'Rosselia – Detalles que Enamoran</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --or: #F5854A;
+  --or2: #E06B30;
+  --or3: #FDEADE;
+  --or4: #FDF4EE;
+  --mn: #4ECBA0;
+  --mn2: #2FA882;
+  --mn3: #D4F3E9;
+  --dk: #1E1612;
+  --dk2: #2C201A;
+  --gry: #7A6E68;
+  --lt: #FBF7F4;
+  --wh: #FFFFFF;
+  --r: 16px;
+  --r2: 24px;
+  --r3: 40px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;color:var(--dk);background:var(--wh);overflow-x:hidden;cursor:none}
+
+/* CURSOR */
+.cursor{position:fixed;pointer-events:none;z-index:9999;mix-blend-mode:difference}
+.cursor-dot{width:8px;height:8px;background:white;border-radius:50%;transform:translate(-50%,-50%)}
+.cursor-ring{width:36px;height:36px;border:1.5px solid rgba(255,255,255,0.7);border-radius:50%;transform:translate(-50%,-50%);transition:width .2s,height .2s,opacity .2s}
+.cursor-ring.hover{width:56px;height:56px}
+
+/* NAV */
+nav{position:fixed;top:0;width:100%;z-index:500;transition:all .4s}
+nav.scrolled{background:rgba(255,255,255,0.97);backdrop-filter:blur(20px);box-shadow:0 1px 0 rgba(0,0,0,0.06)}
+.nav-inner{max-width:1400px;margin:0 auto;padding:0 5%;display:flex;align-items:center;justify-content:space-between;height:72px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo-icon{width:40px;height:40px}
+.logo-text{font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:700;color:var(--dk);line-height:1}
+.logo-text span{color:var(--or)}
+.logo-sub{font-size:.6rem;letter-spacing:.15em;text-transform:uppercase;color:var(--gry);font-family:'DM Sans',sans-serif;font-weight:400}
+.nav-links{display:flex;gap:2rem;list-style:none}
+.nav-links a{text-decoration:none;color:var(--gry);font-size:.82rem;font-weight:500;letter-spacing:.06em;text-transform:uppercase;transition:color .3s;position:relative}
+.nav-links a::after{content:'';position:absolute;bottom:-4px;left:0;width:0;height:1.5px;background:var(--or);transition:width .3s}
+.nav-links a:hover{color:var(--or)}
+.nav-links a:hover::after{width:100%}
+.nav-wa{background:var(--or);color:white;padding:10px 24px;border-radius:50px;font-size:.82rem;font-weight:600;text-decoration:none;transition:all .3s;letter-spacing:.02em;display:flex;align-items:center;gap:6px}
+.nav-wa:hover{background:var(--or2);transform:scale(1.04)}
+
+/* HERO */
+.hero{min-height:100vh;position:relative;overflow:hidden;display:flex;align-items:center}
+.hero-bg{position:absolute;inset:0;background:var(--dk2)}
+.hero-overlay{position:absolute;inset:0;background:linear-gradient(110deg,rgba(30,22,18,.92) 0%,rgba(30,22,18,.7) 50%,transparent 100%);z-index:1}
+.hero-shapes{position:absolute;inset:0;z-index:0;overflow:hidden}
+.shape{position:absolute;border-radius:50%}
+.shape1{width:700px;height:700px;background:radial-gradient(circle,rgba(245,133,74,.25),transparent 70%);top:-200px;right:-100px}
+.shape2{width:400px;height:400px;background:radial-gradient(circle,rgba(78,203,160,.2),transparent 70%);bottom:-100px;left:30%}
+.shape3{width:200px;height:200px;background:rgba(245,133,74,.08);top:30%;right:20%;border-radius:0;transform:rotate(45deg)}
+.hero-content{position:relative;z-index:2;max-width:1400px;margin:0 auto;padding:0 5%;width:100%;display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center}
+.hero-left{}
+.hero-eyebrow{display:inline-flex;align-items:center;gap:10px;padding:8px 18px;background:rgba(245,133,74,.15);border:1px solid rgba(245,133,74,.3);border-radius:50px;color:var(--or);font-size:.78rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;margin-bottom:1.8rem}
+.hero-eyebrow::before{content:'';width:6px;height:6px;background:var(--or);border-radius:50%;animation:blink 1.5s infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.3}}
+.hero h1{font-family:'Cormorant Garamond',serif;font-size:clamp(3.5rem,7vw,6rem);color:white;line-height:1;margin-bottom:1.5rem;font-weight:600}
+.hero h1 em{font-style:italic;color:var(--or);display:block}
+.hero-desc{color:rgba(255,255,255,.65);font-size:1.05rem;line-height:1.85;margin-bottom:2.5rem;max-width:440px}
+.hero-ctas{display:flex;gap:1rem;flex-wrap:wrap;margin-bottom:3rem}
+.btn-glow{background:var(--or);color:white;padding:14px 32px;border-radius:50px;font-weight:600;text-decoration:none;transition:all .3s;box-shadow:0 0 30px rgba(245,133,74,.4);display:inline-flex;align-items:center;gap:8px;font-size:.95rem}
+.btn-glow:hover{transform:translateY(-3px);box-shadow:0 8px 40px rgba(245,133,74,.5)}
+.btn-ghost{color:rgba(255,255,255,.8);border:1px solid rgba(255,255,255,.25);padding:14px 32px;border-radius:50px;font-weight:500;text-decoration:none;transition:all .3s;font-size:.95rem;display:inline-flex;align-items:center;gap:8px}
+.btn-ghost:hover{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.5)}
+.hero-stats{display:flex;gap:2rem}
+.hstat{border-left:2px solid rgba(245,133,74,.4);padding-left:1.2rem;color:white}
+.hstat-n{font-family:'Cormorant Garamond',serif;font-size:2.2rem;font-weight:700;display:block;color:var(--or);line-height:1}
+.hstat-l{font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;opacity:.6;margin-top:2px}
+
+/* HERO RIGHT - Bento cards */
+.hero-right{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:auto auto auto;gap:1rem}
+.bento{border-radius:20px;overflow:hidden;position:relative;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);transition:all .4s}
+.bento:hover{transform:scale(1.02);border-color:rgba(245,133,74,.4)}
+.bento-big{grid-column:1/3;height:200px}
+.bento-med{height:160px}
+.bento-sm{height:120px}
+.bento-bg{position:absolute;inset:0;object-fit:cover;width:100%;height:100%;font-size:4rem;display:flex;align-items:center;justify-content:center;background-size:cover;background-position:center}
+.bento-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(30,22,18,.85),transparent)}
+.bento-label{position:absolute;bottom:1rem;left:1rem;color:white;font-weight:600;font-size:.9rem}
+.bento-tag{position:absolute;top:.8rem;right:.8rem;background:rgba(245,133,74,.9);color:white;font-size:.65rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:4px 10px;border-radius:50px}
+
+/* PRODUCTS SHOWCASE */
+.showcase{background:var(--lt);padding:100px 0}
+.showcase-inner{max-width:1400px;margin:0 auto;padding:0 5%}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;margin-bottom:3.5rem;flex-wrap:wrap;gap:1rem}
+.sec-tag{display:inline-block;background:var(--or3);color:var(--or2);font-size:.7rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:6px 16px;border-radius:50px;margin-bottom:.8rem}
+.sec-tag.gr{background:var(--mn3);color:var(--mn2)}
+.sec-title{font-family:'Cormorant Garamond',serif;font-size:clamp(2.2rem,4vw,3.5rem);line-height:1.1;font-weight:600;color:var(--dk)}
+.sec-title em{font-style:italic;color:var(--or)}
+.see-all{color:var(--or);font-weight:600;font-size:.9rem;text-decoration:none;border-bottom:1px solid var(--or);padding-bottom:2px;transition:opacity .2s;white-space:nowrap}
+.see-all:hover{opacity:.7}
+
+/* Category tabs */
+.cat-tabs{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:2.5rem}
+.cat-tab{padding:8px 20px;border-radius:50px;font-size:.82rem;font-weight:600;cursor:pointer;border:1.5px solid transparent;transition:all .25s;background:white;color:var(--gry)}
+.cat-tab.active,.cat-tab:hover{background:var(--or);color:white;border-color:var(--or)}
+
+/* Product grid */
+.prod-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.prod-card{background:white;border-radius:var(--r2);overflow:hidden;transition:all .35s;cursor:pointer;position:relative;group:true}
+.prod-card:hover{transform:translateY(-8px);box-shadow:0 24px 60px rgba(245,133,74,.15)}
+.prod-img{aspect-ratio:1;background:var(--or4);display:flex;align-items:center;justify-content:center;font-size:3.5rem;position:relative;overflow:hidden;transition:all .35s}
+.prod-card:hover .prod-img{background:var(--or3)}
+.prod-img-overlay{position:absolute;inset:0;background:rgba(245,133,74,.15);opacity:0;transition:.3s;display:flex;align-items:center;justify-content:center}
+.prod-card:hover .prod-img-overlay{opacity:1}
+.prod-img-overlay span{background:var(--or);color:white;padding:8px 18px;border-radius:50px;font-size:.78rem;font-weight:700;transform:translateY(8px);transition:transform .3s}
+.prod-card:hover .prod-img-overlay span{transform:translateY(0)}
+.prod-info{padding:1.2rem}
+.prod-name{font-weight:600;font-size:.95rem;color:var(--dk);margin-bottom:.3rem}
+.prod-desc{font-size:.78rem;color:var(--gry);line-height:1.5}
+.prod-badge{display:inline-block;margin-top:.7rem;background:var(--or4);color:var(--or2);font-size:.65rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:3px 10px;border-radius:50px}
+.prod-badge.mn{background:var(--mn3);color:var(--mn2)}
+.prod-feat{grid-column:span 2;grid-row:span 2}
+.prod-feat .prod-img{aspect-ratio:auto;height:100%;min-height:300px;font-size:6rem}
+
+/* GALLERY MASONRY */
+.gallery{background:var(--dk);padding:100px 0;overflow:hidden}
+.gallery-inner{max-width:1400px;margin:0 auto;padding:0 5%}
+.gallery .sec-title{color:white}
+.gallery .sec-tag{background:rgba(245,133,74,.2);color:var(--or)}
+.masonry{column-count:4;column-gap:1rem;margin-top:3rem}
+.masonry-item{break-inside:avoid;margin-bottom:1rem;border-radius:var(--r);overflow:hidden;cursor:pointer;position:relative;transition:transform .3s}
+.masonry-item:hover{transform:scale(1.02)}
+.masonry-img{width:100%;display:block;background:var(--dk2);position:relative;overflow:hidden}
+.masonry-img .emoji-art{width:100%;display:flex;align-items:center;justify-content:center;background:var(--dk2);font-size:3rem;position:relative}
+.masonry-item:hover .masonry-hover{opacity:1}
+.masonry-hover{position:absolute;inset:0;background:rgba(245,133,74,.85);display:flex;align-items:center;justify-content:center;opacity:0;transition:.3s}
+.masonry-hover-icon{font-size:2rem;color:white}
+
+/* EVENTOS */
+.eventos{background:var(--lt);padding:100px 0}
+.eventos-inner{max-width:1400px;margin:0 auto;padding:0 5%}
+.eventos-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin-top:3rem}
+.ev-card{border-radius:var(--r2);overflow:hidden;position:relative;cursor:pointer;transition:all .35s}
+.ev-card:hover{transform:translateY(-6px);box-shadow:0 20px 50px rgba(0,0,0,.15)}
+.ev-card-inner{aspect-ratio:.85;display:flex;flex-direction:column;justify-content:flex-end;padding:2rem;position:relative;overflow:hidden}
+.ev-bg{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:5rem;transition:transform .5s}
+.ev-card:hover .ev-bg{transform:scale(1.08)}
+.ev-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(20,12,8,.9) 0%,rgba(20,12,8,.3) 60%,transparent 100%);transition:.3s}
+.ev-card:hover .ev-overlay{background:linear-gradient(to top,rgba(245,133,74,.9) 0%,rgba(245,133,74,.4) 60%,rgba(245,133,74,.1) 100%)}
+.ev-content{position:relative;z-index:1}
+.ev-icon-badge{width:48px;height:48px;background:rgba(255,255,255,.15);border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:1.5rem;margin-bottom:1rem;backdrop-filter:blur(10px)}
+.ev-name{font-family:'Cormorant Garamond',serif;font-size:1.5rem;color:white;font-weight:600;line-height:1.1}
+.ev-desc{color:rgba(255,255,255,.7);font-size:.82rem;margin-top:.5rem;line-height:1.5;max-width:200px}
+.ev-arrow{color:var(--or);font-size:1.2rem;margin-top:.8rem;transform:translateX(0);transition:transform .3s;display:block}
+.ev-card:hover .ev-arrow{transform:translateX(6px)}
+
+/* MATERIALES */
+.materiales{background:white;padding:100px 0}
+.mat-inner{max-width:1400px;margin:0 auto;padding:0 5%}
+.mat-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:1.5rem;margin-top:3rem}
+.mat-card{border-radius:var(--r2);padding:3rem 2.5rem;position:relative;overflow:hidden;transition:all .35s;cursor:default}
+.mat-card:hover{transform:translateY(-5px)}
+.mat-or{background:linear-gradient(135deg,#F5854A 0%,#F7A06C 100%)}
+.mat-dk{background:linear-gradient(135deg,#2C1A0E 0%,#5C3D28 100%)}
+.mat-mn{background:linear-gradient(135deg,#4ECBA0 0%,#78DDB9 100%)}
+.mat-deco{position:absolute;top:-40px;right:-40px;width:180px;height:180px;border-radius:50%;background:rgba(255,255,255,.1)}
+.mat-deco2{position:absolute;bottom:-60px;left:-30px;width:220px;height:220px;border-radius:50%;background:rgba(255,255,255,.05)}
+.mat-icon{font-size:3.5rem;margin-bottom:1.5rem;display:block;position:relative}
+.mat-title{font-family:'Cormorant Garamond',serif;font-size:2rem;color:white;font-weight:700;margin-bottom:.8rem;position:relative}
+.mat-desc{color:rgba(255,255,255,.75);font-size:.9rem;line-height:1.7;position:relative}
+.mat-items{margin-top:1.5rem;display:flex;flex-direction:column;gap:.5rem;position:relative}
+.mat-item{display:flex;align-items:center;gap:.7rem;color:rgba(255,255,255,.85);font-size:.85rem}
+.mat-item::before{content:'';width:5px;height:5px;background:rgba(255,255,255,.6);border-radius:50%;flex-shrink:0}
+
+/* PROCESO */
+.proceso{background:var(--lt);padding:100px 0}
+.proc-inner{max-width:1400px;margin:0 auto;padding:0 5%}
+.proc-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:3rem;position:relative}
+.proc-connector{position:absolute;top:40px;left:calc(12.5% + 20px);right:calc(12.5% + 20px);height:1px;background:linear-gradient(to right,var(--or),var(--mn));z-index:0}
+.proc-card{background:white;border-radius:var(--r2);padding:2rem 1.5rem;text-align:center;position:relative;z-index:1;transition:all .3s}
+.proc-card:hover{transform:translateY(-5px);box-shadow:0 15px 40px rgba(245,133,74,.12)}
+.proc-num{width:60px;height:60px;background:var(--or);border-radius:50%;color:white;font-family:'Cormorant Garamond',serif;font-size:1.6rem;font-weight:700;display:flex;align-items:center;justify-content:center;margin:0 auto 1.2rem;box-shadow:0 6px 20px rgba(245,133,74,.35)}
+.proc-num.mn{background:var(--mn);box-shadow:0 6px 20px rgba(78,203,160,.35)}
+.proc-title{font-weight:700;font-size:1rem;margin-bottom:.5rem;color:var(--dk)}
+.proc-desc{font-size:.82rem;color:var(--gry);line-height:1.6}
+
+/* SOCIAL SECTION */
+.social{background:var(--dk);padding:100px 0}
+.social-inner{max-width:1400px;margin:0 auto;padding:0 5%}
+.social .sec-title{color:white}
+.social .sec-tag{background:rgba(245,133,74,.2);color:var(--or)}
+.social-desc{color:rgba(255,255,255,.55);font-size:1rem;max-width:500px;line-height:1.8;margin-top:.8rem}
+.social-platforms{display:flex;gap:1rem;margin-top:2.5rem;flex-wrap:wrap}
+.plat-btn{display:flex;align-items:center;gap:10px;padding:12px 24px;border-radius:50px;font-weight:600;font-size:.85rem;cursor:pointer;border:1.5px solid rgba(255,255,255,.15);background:rgba(255,255,255,.06);color:rgba(255,255,255,.7);transition:all .3s}
+.plat-btn.active,.plat-btn:hover{border-color:var(--or);background:rgba(245,133,74,.15);color:white}
+.plat-btn svg{width:18px;height:18px;flex-shrink:0}
+.plat-btn.fb.active,.plat-btn.fb:hover{border-color:#1877F2;background:rgba(24,119,242,.15)}
+.plat-btn.ig.active,.plat-btn.ig:hover{border-color:#E1306C;background:rgba(225,48,108,.15)}
+.plat-btn.tt.active,.plat-btn.tt:hover{border-color:#69C9D0;background:rgba(105,201,208,.15)}
+
+/* Social mosaic */
+.social-mosaic{margin-top:2.5rem;display:none;animation:fadeUp .4s ease}
+.social-mosaic.show{display:block}
+@keyframes fadeUp{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.mosaic-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:1.5rem;flex-wrap:wrap;gap:1rem}
+.mosaic-profile{display:flex;align-items:center;gap:1rem}
+.mosaic-avatar{width:56px;height:56px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.8rem;font-weight:700;color:white;flex-shrink:0}
+.mosaic-name{color:white;font-weight:700;font-size:1rem}
+.mosaic-handle{color:rgba(255,255,255,.5);font-size:.82rem;margin-top:2px}
+.mosaic-follow{padding:9px 22px;border-radius:50px;font-weight:700;font-size:.82rem;text-decoration:none;transition:all .3s;display:inline-block}
+.mosaic-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem}
+.mosaic-grid.fb-grid{grid-template-columns:repeat(3,1fr)}
+.mosaic-post{aspect-ratio:1;background:rgba(255,255,255,.05);border-radius:var(--r);overflow:hidden;cursor:pointer;position:relative;transition:transform .3s}
+.mosaic-post:hover{transform:scale(1.03)}
+.mosaic-post-inner{width:100%;height:100%;display:flex;align-items:center;justify-content:center;font-size:2.8rem;position:relative}
+.mosaic-post-hover{position:absolute;inset:0;background:rgba(0,0,0,.55);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.4rem;opacity:0;transition:.25s}
+.mosaic-post:hover .mosaic-post-hover{opacity:1}
+.mosaic-post-hover span{color:white;font-size:.8rem;font-weight:600;display:flex;align-items:center;gap:5px}
+.post-big{grid-column:span 2;grid-row:span 2}
+.mosaic-cta{margin-top:1.5rem;text-align:center}
+.mosaic-cta a{color:var(--or);font-weight:600;font-size:.9rem;text-decoration:none;border-bottom:1px solid rgba(245,133,74,.4);padding-bottom:2px;transition:opacity .2s}
+.mosaic-cta a:hover{opacity:.7}
+
+/* TESTIMONIAL STRIP */
+.strip{background:var(--or);padding:60px 5%;overflow:hidden}
+.strip-inner{max-width:1400px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:2rem;flex-wrap:wrap}
+.strip-text{color:white}
+.strip-title{font-family:'Cormorant Garamond',serif;font-size:2.5rem;font-weight:700;line-height:1.1}
+.strip-sub{opacity:.85;font-size:1rem;margin-top:.4rem}
+.strip-cta{background:white;color:var(--or);padding:14px 32px;border-radius:50px;font-weight:700;text-decoration:none;transition:all .3s;white-space:nowrap;flex-shrink:0}
+.strip-cta:hover{transform:scale(1.05);box-shadow:0 8px 30px rgba(0,0,0,.15)}
+
+/* CONTACTO */
+.contacto{background:var(--dk2);padding:100px 0}
+.cont-inner{max-width:1400px;margin:0 auto;padding:0 5%;display:grid;grid-template-columns:1fr 1fr;gap:6rem;align-items:start}
+.cont-left{}
+.cont-left .sec-title{color:white}
+.cont-left .sec-tag{background:rgba(245,133,74,.2);color:var(--or)}
+.cont-left p{color:rgba(255,255,255,.55);font-size:1rem;line-height:1.8;margin-top:1rem;max-width:420px}
+.cont-channels{display:flex;flex-direction:column;gap:1rem;margin-top:2.5rem}
+.cont-ch{display:flex;align-items:center;gap:1.2rem;padding:1.2rem 1.5rem;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.08);border-radius:var(--r);text-decoration:none;transition:all .3s}
+.cont-ch:hover{background:rgba(245,133,74,.12);border-color:rgba(245,133,74,.3);transform:translateX(5px)}
+.cont-ch-icon{width:44px;height:44px;background:var(--or);border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:1.2rem;flex-shrink:0}
+.cont-ch-info label{display:block;font-size:.7rem;text-transform:uppercase;letter-spacing:.1em;color:rgba(255,255,255,.4);margin-bottom:3px}
+.cont-ch-info span{color:white;font-weight:600;font-size:.9rem}
+.cont-right{}
+.socials-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.soc-card{padding:2rem;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.08);border-radius:var(--r2);text-decoration:none;transition:all .3s;display:flex;flex-direction:column;gap:.5rem}
+.soc-card:hover{transform:translateY(-4px)}
+.soc-card.fb:hover{background:rgba(24,119,242,.12);border-color:rgba(24,119,242,.3)}
+.soc-card.ig:hover{background:rgba(225,48,108,.12);border-color:rgba(225,48,108,.3)}
+.soc-card.tt:hover{background:rgba(105,201,208,.12);border-color:rgba(105,201,208,.3)}
+.soc-card.em:hover{background:rgba(78,203,160,.12);border-color:rgba(78,203,160,.3)}
+.soc-icon{font-size:1.8rem}
+.soc-name{color:white;font-weight:700;font-size:.95rem}
+.soc-handle{color:rgba(255,255,255,.4);font-size:.8rem}
+.soc-arrow{color:rgba(255,255,255,.3);font-size:.9rem;margin-top:.5rem;transition:color .3s,transform .3s}
+.soc-card:hover .soc-arrow{color:white;transform:translateX(4px)}
+.loc-card{margin-top:1rem;padding:1.8rem;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.08);border-radius:var(--r2);display:flex;align-items:center;gap:1rem}
+.loc-pin{font-size:2rem}
+.loc-info label{display:block;font-size:.7rem;text-transform:uppercase;letter-spacing:.1em;color:rgba(255,255,255,.4);margin-bottom:3px}
+.loc-info span{color:white;font-weight:600}
+.loc-info p{color:rgba(255,255,255,.5);font-size:.82rem;margin-top:3px}
+
+/* FOOTER */
+footer{background:var(--dk);border-top:1px solid rgba(255,255,255,.06);padding:3rem 5%;text-align:center}
+footer p{color:rgba(255,255,255,.35);font-size:.82rem}
+footer strong{color:var(--or)}
+
+/* WA FLOAT */
+.wa-float{position:fixed;bottom:2rem;right:2rem;z-index:400;width:58px;height:58px;background:#25D366;color:white;border-radius:50%;display:flex;align-items:center;justify-content:center;text-decoration:none;box-shadow:0 4px 24px rgba(37,211,102,.5);transition:all .3s;animation:wpulse 2.5s infinite}
+.wa-float:hover{transform:scale(1.12)}
+@keyframes wpulse{0%,100%{box-shadow:0 4px 24px rgba(37,211,102,.5)}50%{box-shadow:0 4px 40px rgba(37,211,102,.75)}}
+
+/* LIGHTBOX */
+.lightbox{position:fixed;inset:0;background:rgba(0,0,0,.92);z-index:999;display:none;align-items:center;justify-content:center;backdrop-filter:blur(8px)}
+.lightbox.open{display:flex}
+.lb-content{background:var(--dk2);border-radius:var(--r2);padding:3rem;max-width:500px;width:90%;text-align:center;position:relative;animation:lbIn .3s ease}
+@keyframes lbIn{from{transform:scale(.9);opacity:0}to{transform:scale(1);opacity:1}}
+.lb-close{position:absolute;top:1rem;right:1.2rem;background:none;border:none;color:rgba(255,255,255,.5);font-size:1.5rem;cursor:pointer;transition:color .2s}
+.lb-close:hover{color:white}
+.lb-emoji{font-size:5rem;margin-bottom:1rem;display:block}
+.lb-title{font-family:'Cormorant Garamond',serif;font-size:2rem;color:white;font-weight:700;margin-bottom:.5rem}
+.lb-desc{color:rgba(255,255,255,.55);font-size:.9rem;line-height:1.7}
+.lb-cta{margin-top:1.5rem;display:inline-flex;align-items:center;gap:8px;background:var(--or);color:white;padding:12px 26px;border-radius:50px;text-decoration:none;font-weight:600;transition:all .3s}
+.lb-cta:hover{background:var(--or2)}
+
+/* FADE IN ANIMATION */
+.reveal{opacity:0;transform:translateY(30px);transition:opacity .7s,transform .7s}
+.reveal.on{opacity:1;transform:none}
+.reveal-delay-1{transition-delay:.1s}
+.reveal-delay-2{transition-delay:.2s}
+.reveal-delay-3{transition-delay:.3s}
+.reveal-delay-4{transition-delay:.4s}
+
+/* RESPONSIVE */
+@media(max-width:1100px){
+  .prod-grid{grid-template-columns:repeat(3,1fr)}
+  .prod-feat{grid-column:span 1;grid-row:span 1}
+  .prod-feat .prod-img{min-height:160px}
+  .masonry{column-count:3}
+}
+@media(max-width:900px){
+  .hero-content{grid-template-columns:1fr}
+  .hero-right{display:none}
+  .eventos-grid{grid-template-columns:1fr 1fr}
+  .mat-grid{grid-template-columns:1fr}
+  .proc-grid{grid-template-columns:1fr 1fr}
+  .proc-connector{display:none}
+  .cont-inner{grid-template-columns:1fr;gap:3rem}
+  .masonry{column-count:2}
+}
+@media(max-width:640px){
+  nav .nav-links,.nav-wa{display:none}
+  .prod-grid{grid-template-columns:1fr 1fr}
+  .eventos-grid{grid-template-columns:1fr}
+  .masonry{column-count:2}
+  .mosaic-grid{grid-template-columns:repeat(3,1fr)}
+  .post-big{grid-column:span 1;grid-row:span 1}
+  section,.showcase,.gallery,.eventos,.materiales,.proceso,.social,.contacto{padding:60px 4%}
+  .showcase-inner,.gallery-inner,.eventos-inner,.mat-inner,.proc-inner,.social-inner,.cont-inner{padding:0 4%}
+  .strip-inner{flex-direction:column;text-align:center}
+}
+</style>
+</head>
+<body>
+
+<!-- CUSTOM CURSOR -->
+<div class="cursor" id="cursorDot" style="position:fixed;top:0;left:0;pointer-events:none;z-index:9999"><div class="cursor-dot"></div></div>
+<div class="cursor" id="cursorRing" style="position:fixed;top:0;left:0;pointer-events:none;z-index:9998"><div class="cursor-ring" id="ring"></div></div>
+
+<!-- NAV -->
+<nav id="mainNav">
+  <div class="nav-inner">
+    <a class="logo" href="#">
+      <svg class="logo-icon" viewBox="0 0 40 40" fill="none">
+        <rect x="7" y="18" width="26" height="17" rx="3" fill="none" stroke="#F5854A" stroke-width="1.8"/>
+        <rect x="5" y="13" width="30" height="6" rx="2.5" fill="none" stroke="#F5854A" stroke-width="1.8"/>
+        <line x1="20" y1="13" x2="20" y2="35" stroke="#4ECBA0" stroke-width="2.2"/>
+        <path d="M20 13 C19 10 14 5 16 3 C18 1 20 4 20 8" fill="none" stroke="#4ECBA0" stroke-width="1.8" stroke-linecap="round"/>
+        <path d="M20 13 C21 10 26 5 24 3 C22 1 20 4 20 8" fill="none" stroke="#4ECBA0" stroke-width="1.8" stroke-linecap="round"/>
+      </svg>
+      <div>
+        <div class="logo-text">D'<span>Rosselia</span></div>
+        <div class="logo-sub">Detalles que enamoran</div>
+      </div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#showcase">Productos</a></li>
+      <li><a href="#galeria">Galería</a></li>
+      <li><a href="#eventos">Eventos</a></li>
+      <li><a href="#social">Redes</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+    <a class="nav-wa" href="https://wa.me/51951687514" target="_blank">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+      Pedir ahora
+    </a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="inicio">
+  <div class="hero-bg">
+    <div class="hero-shapes">
+      <div class="shape shape1"></div>
+      <div class="shape shape2"></div>
+      <div class="shape shape3"></div>
+    </div>
+    <!-- Animated background tiles -->
+    <div id="heroBg" style="position:absolute;inset:0;z-index:0;display:grid;grid-template-columns:repeat(6,1fr);grid-template-rows:repeat(4,1fr);opacity:.08;pointer-events:none"></div>
+  </div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <div class="hero-left">
+      <div class="hero-eyebrow">+3 años elaborando detalles con amor desde Cajamarca</div>
+      <h1>Regalos que<br><em>enamoran</em><br>al instante</h1>
+      <p class="hero-desc">Detalles sublimados, arreglos florales y productos personalizados para cada momento especial. ¡Tu elección es la mejor opción!</p>
+      <div class="hero-ctas">
+        <a href="https://wa.me/51951687514" class="btn-glow" target="_blank">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+          Cotizar gratis
+        </a>
+        <a href="#showcase" class="btn-ghost">Ver catálogo →</a>
+      </div>
+      <div class="hero-stats">
+        <div class="hstat"><span class="hstat-n">+3</span><span class="hstat-l">Años de experiencia</span></div>
+        <div class="hstat"><span class="hstat-n">100%</span><span class="hstat-l">Personalizado</span></div>
+        <div class="hstat"><span class="hstat-n">❤️</span><span class="hstat-l">Elaborado con amor</span></div>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="bento bento-big" style="background:linear-gradient(135deg,rgba(245,133,74,.2),rgba(78,203,160,.15))">
+        <div class="bento-bg" style="font-size:5rem;background:linear-gradient(135deg,rgba(245,133,74,.1),rgba(30,22,18,0))">🎁</div>
+        <div class="bento-overlay"></div>
+        <div class="bento-label">Regalos sublimados únicos</div>
+        <div class="bento-tag">Personalizado</div>
+      </div>
+      <div class="bento bento-med" style="background:rgba(245,133,74,.1)">
+        <div class="bento-bg" style="font-size:3.5rem">☕🖱️</div>
+        <div class="bento-overlay"></div>
+        <div class="bento-label">Tazas & Pad Mouse</div>
+      </div>
+      <div class="bento bento-med" style="background:rgba(78,203,160,.1)">
+        <div class="bento-bg" style="font-size:3.5rem">🌸💐</div>
+        <div class="bento-overlay"></div>
+        <div class="bento-label">Arreglos florales</div>
+      </div>
+      <div class="bento bento-sm" style="background:rgba(245,133,74,.08)">
+        <div class="bento-bg" style="font-size:2.5rem">💎</div>
+        <div class="bento-overlay"></div>
+        <div class="bento-label">En acrílico</div>
+      </div>
+      <div class="bento bento-sm" style="background:rgba(255,255,255,.04)">
+        <div class="bento-bg" style="font-size:2.5rem">🪵</div>
+        <div class="bento-overlay"></div>
+        <div class="bento-label">En madera</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCTS SHOWCASE -->
+<section class="showcase" id="showcase">
+  <div class="showcase-inner">
+    <div class="sec-head">
+      <div class="reveal">
+        <div class="sec-tag">Catálogo de productos</div>
+        <h2 class="sec-title">Todo lo que puedes<br><em>personalizar</em></h2>
+      </div>
+      <a href="https://wa.me/51951687514" class="see-all reveal" target="_blank">Pedir cotización →</a>
+    </div>
+    <div class="cat-tabs reveal">
+      <div class="cat-tab active" data-cat="todos">Todos</div>
+      <div class="cat-tab" data-cat="sublimados">Sublimados</div>
+      <div class="cat-tab" data-cat="textil">Textil</div>
+      <div class="cat-tab" data-cat="accesorios">Accesorios</div>
+      <div class="cat-tab" data-cat="florales">Florales</div>
+      <div class="cat-tab" data-cat="materiales">Acrílico & Madera</div>
+    </div>
+    <div class="prod-grid" id="prodGrid">
+      <!-- featured -->
+      <div class="prod-card prod-feat reveal" data-cat="sublimados" data-name="Tazas Personalizadas" data-desc="Tazas sublimadas con tu foto, frase o diseño favorito. Perfectas para regalo." data-emoji="☕">
+        <div class="prod-img" style="background:linear-gradient(135deg,#FDE8DC,#FBF0E8);font-size:5rem">☕<div class="prod-img-overlay"><span>Ver detalle</span></div></div>
+        <div class="prod-info">
+          <div class="prod-name">Tazas Personalizadas</div>
+          <div class="prod-desc">Con foto, frase o diseño. Sublimado de alta calidad, colores duraderos.</div>
+          <span class="prod-badge">Sublimado</span>
+        </div>
+      </div>
+      <div class="prod-card reveal reveal-delay-1" data-cat="textil" data-name="Polos Sublimados" data-desc="Polos de alta calidad sublimados full o con estampado personalizado." data-emoji="👕">
+        <div class="prod-img">👕<div class="prod-img-overlay"><span>Ver detalle</span></div></div>
+        <div class="prod-info">
+          <div class="prod-name">Polos Sublimados</div>
+          <div class="prod-desc">Diseño full o parcial, para grupos, empresas o regalos.</div>
+          <span class="prod-badge">Textil</span>
+        </div>
+      </div>
+      <div class="prod-card reveal reveal-delay-2" data-cat="textil" data-name="Gorros Personalizados" data-desc="Gorros bordados o sublimados con tu diseño, nombre o logo." data-emoji="🧢">
+        <div class="prod-img">🧢<div class="prod-img-overlay"><span>Ver detalle</span></div></div>
+        <div class="prod-info">
+          <div class="prod-name">Gorros Personalizados</div>
+          <div class="prod-desc">Bordados o sublimados con tu diseño exclusivo.</div>
+          <span class="prod-badge">Textil</span>
+        </div>
+      </div>
+      <div class="prod-card reveal reveal-delay-3" data-cat="sublimados" data-name="Pad Mouse Foto" data-desc="Mousepad personalizado con tu foto favorita o diseño corporativo. Antideslizante." data-emoji="🖱️">
+        <div class="prod-img">🖱️<div class="prod-img-overlay"><span>Ver detalle</span></div></div>
+        <div class="prod-info">
+          <div class="prod-name">Pad Mouse Foto</div>
+          <div class="prod-desc">Antideslizante, sublimado full color con cualquier imagen.</div>
+          <span class="prod-badge">Sublimado</span>
+        </div>
+      </div>
+      <div class="prod-card reveal" data-cat="sublimados" data-name="Tomatodos" data-desc="Botellas reutilizables personalizadas sublimadas. Ideales para regalo corporativo o personal." data-emoji="🍶">
+        <div class="prod-img">🍶<div class="prod-img-overlay"><span>Ver detalle</span></div></div>
+        <div class="prod-info">
+          <div class="prod-name">Tomatodos</div>
+          <div class="prod-desc">Botellas sublimadas full color, reutilizables y ecológicas.</div>
+          <span class="prod-badge">Sublimado</span>
+        </div>
+      </div>
+      <div class="prod-card reveal reveal-delay-1" data-cat="sublimados" data-name="Almohadas" data-desc="Almohadas sublimadas con fotos o diseños especiales. El regalo más cálido y personal." data-emoji="🛏️">
+        <div class="prod-img">🛏️<div class="prod-img-overlay"><span>Ver detalle</span></div></div>
+        <div class="prod-info">
+          <div class="prod-name">Almohadas</div>
+          <div class="prod-desc">Con tu foto favorita o diseño especial, suave y duradera.</div>
+          <span class="prod-badge">Sublimado</span>
+        </div>
+      </div>
+      <div class="prod-card reveal reveal-delay-2" data-cat="accesorios" data-name="Lanyards" data-desc="Lanyards personalizados para empresas, eventos o uso diario. Con tu logo y colores." data-emoji="🏷️">
+        <div class="prod-img" style="background:linear-gradient(135deg,#D4F3E9,#EBF9F4)">🏷️<div class="prod-img-overlay"><span>Ver detalle</span></div></div>
+        <div class="prod-info">
+          <div class="prod-name">Lanyards</div>
+          <div class="prod-desc">Corporativos o personales, con tu logo y colores de marca.</div>
+          <span class="prod-badge mn">Accesorio</span>
+        </div>
+      </div>
+      <div class="prod-card reveal reveal-delay-3" data-cat="accesorios" data-name="Llaveros" data-desc="Llaveros personalizados en acrílico, metal o madera. Perfectos como recordatorios." data-emoji="🗝️">
+        <div class="prod-img" style="background:linear-gradient(135deg,#D4F3E9,#EBF9F4)">🗝️<div class="prod-img-overlay"><span>Ver detalle</span></div></div>
+        <div class="prod-info">
+          <div class="prod-name">Llaveros</div>
+          <div class="prod-desc">En acrílico, metal o madera con diseño personalizado.</div>
+          <span class="prod-badge mn">Accesorio</span>
+        </div>
+      </div>
+      <div class="prod-card reveal" data-cat="florales" data-name="Arreglos Florales" data-desc="Composiciones florales elaboradas con amor para cualquier ocasión especial." data-emoji="💐">
+        <div class="prod-img" style="background:linear-gradient(135deg,#FDE8DC,#FBF0E8);font-size:3.5rem">💐<div class="prod-img-overlay"><span>Ver detalle</span></div></div>
+        <div class="prod-info">
+          <div class="prod-name">Arreglos Florales</div>
+          <div class="prod-desc">Composiciones únicas para celebraciones, cumpleaños y más.</div>
+          <span class="prod-badge">Floral</span>
+        </div>
+      </div>
+      <div class="prod-card reveal reveal-delay-1" data-cat="materiales" data-name="En Acrílico" data-desc="Piezas elegantes en acrílico con grabado láser o impresión UV. Brillantes y resistentes." data-emoji="💎">
+        <div class="prod-img" style="background:linear-gradient(135deg,#E8F4FD,#D0E9F7)">💎<div class="prod-img-overlay"><span>Ver detalle</span></div></div>
+        <div class="prod-info">
+          <div class="prod-name">En Acrílico</div>
+          <div class="prod-desc">Grabado láser o impresión UV. Brillante y duradero.</div>
+          <span class="prod-badge mn">Material Premium</span>
+        </div>
+      </div>
+      <div class="prod-card reveal reveal-delay-2" data-cat="materiales" data-name="En MDF" data-desc="Detalles decorativos en MDF con corte y grabado de precisión. Versátil y económico." data-emoji="📦">
+        <div class="prod-img" style="background:linear-gradient(135deg,#F5EDE0,#EDD9C0)">📦<div class="prod-img-overlay"><span>Ver detalle</span></div></div>
+        <div class="prod-info">
+          <div class="prod-name">En MDF</div>
+          <div class="prod-desc">Corte y grabado de precisión. Ideal para recordatorios decorativos.</div>
+          <span class="prod-badge">Material</span>
+        </div>
+      </div>
+      <div class="prod-card reveal reveal-delay-3" data-cat="materiales" data-name="En Madera" data-desc="Calidez natural con grabados artesanales personalizados. Cada pieza es única." data-emoji="🌿">
+        <div class="prod-img" style="background:linear-gradient(135deg,#EDE0D0,#D4BE9E)">🌿<div class="prod-img-overlay"><span>Ver detalle</span></div></div>
+        <div class="prod-info">
+          <div class="prod-name">En Madera</div>
+          <div class="prod-desc">Grabado artesanal en madera natural. Calidad y calidez únicos.</div>
+          <span class="prod-badge">Material</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY MASONRY -->
+<section class="gallery" id="galeria">
+  <div class="gallery-inner">
+    <div class="sec-head">
+      <div class="reveal">
+        <div class="sec-tag">Galería de trabajos</div>
+        <h2 class="sec-title" style="color:white">Nuestra <em>colección</em><br>de detalles</h2>
+      </div>
+      <a href="https://www.instagram.com/droseliaof/" class="see-all" target="_blank" style="color:var(--or)">Ver Instagram →</a>
+    </div>
+    <div class="masonry" id="masonryGrid">
+      <!-- Generated by JS -->
+    </div>
+  </div>
+</section>
+
+<!-- EVENTOS -->
+<section class="eventos" id="eventos">
+  <div class="eventos-inner">
+    <div class="sec-head reveal">
+      <div>
+        <div class="sec-tag gr">Recordatorios & Celebraciones</div>
+        <h2 class="sec-title">Para cada momento<br><em>especial</em></h2>
+      </div>
+    </div>
+    <div class="eventos-grid">
+      <div class="ev-card reveal" data-ev="Misas" data-evdesc="Recordatorios y detalles únicos para celebrar la fe y espiritualidad. Personalizados con imágenes religiosas y mensajes especiales." data-evemoji="⛪">
+        <div class="ev-card-inner">
+          <div class="ev-bg" style="background:linear-gradient(135deg,#2C1A0E,#5C3D28)">⛪</div>
+          <div class="ev-overlay"></div>
+          <div class="ev-content">
+            <div class="ev-icon-badge">⛪</div>
+            <div class="ev-name">Misas</div>
+            <div class="ev-desc">Recordatorios religiosos únicos y personalizados</div>
+            <span class="ev-arrow">→</span>
+          </div>
+        </div>
+      </div>
+      <div class="ev-card reveal reveal-delay-1" data-ev="Bautizos" data-evdesc="Detalles únicos para el primer gran sacramento. Llaveros, tarjetas, cajas y más personalizados para recordar este día tan especial." data-evemoji="💧">
+        <div class="ev-card-inner">
+          <div class="ev-bg" style="background:linear-gradient(135deg,#1A2C4E,#2A4A7F)">💧</div>
+          <div class="ev-overlay"></div>
+          <div class="ev-content">
+            <div class="ev-icon-badge">💧</div>
+            <div class="ev-name">Bautizos</div>
+            <div class="ev-desc">El primer sacramento merece el mejor detalle</div>
+            <span class="ev-arrow">→</span>
+          </div>
+        </div>
+      </div>
+      <div class="ev-card reveal reveal-delay-2" data-ev="Promociones" data-evdesc="Celebra el logro académico con recordatorios y detalles personalizados únicos. Tazas, polos, llaveros y más con el año y nombre del graduado." data-evemoji="🎓">
+        <div class="ev-card-inner">
+          <div class="ev-bg" style="background:linear-gradient(135deg,#1A3A2C,#2A6044)">🎓</div>
+          <div class="ev-overlay"></div>
+          <div class="ev-content">
+            <div class="ev-icon-badge">🎓</div>
+            <div class="ev-name">Promociones</div>
+            <div class="ev-desc">Recuerdos únicos para graduaciones y promociones</div>
+            <span class="ev-arrow">→</span>
+          </div>
+        </div>
+      </div>
+      <div class="ev-card reveal" data-ev="15 Años" data-evdesc="La celebración más especial merece los mejores detalles. Arreglos florales, recordatorios personalizados, cajas y todo para hacer el día perfecto." data-evemoji="👑">
+        <div class="ev-card-inner">
+          <div class="ev-bg" style="background:linear-gradient(135deg,#3A1A2C,#6A2A4E)">👑</div>
+          <div class="ev-overlay"></div>
+          <div class="ev-content">
+            <div class="ev-icon-badge">👑</div>
+            <div class="ev-name">15 Años</div>
+            <div class="ev-desc">La celebración más especial con los mejores detalles</div>
+            <span class="ev-arrow">→</span>
+          </div>
+        </div>
+      </div>
+      <div class="ev-card reveal reveal-delay-1" data-ev="Cumpleaños" data-evdesc="Sorprende a quien más quieres con un regalo completamente personalizado. Tazas, almohadas, arreglos florales y mucho más elaborados con amor." data-evemoji="🎂">
+        <div class="ev-card-inner">
+          <div class="ev-bg" style="background:linear-gradient(135deg,#3A2A0E,#6A4E1A)">🎂</div>
+          <div class="ev-overlay"></div>
+          <div class="ev-content">
+            <div class="ev-icon-badge">🎂</div>
+            <div class="ev-name">Cumpleaños</div>
+            <div class="ev-desc">Detalles únicos para sorprender a quien más quieres</div>
+            <span class="ev-arrow">→</span>
+          </div>
+        </div>
+      </div>
+      <div class="ev-card reveal reveal-delay-2" data-ev="Arreglos Florales" data-evdesc="Composiciones florales elaboradas con mucho amor para cualquier evento especial. Personalizamos colores y estilos según tu ocasión." data-evemoji="🌸">
+        <div class="ev-card-inner">
+          <div class="ev-bg" style="background:linear-gradient(135deg,#2C1A2A,#5C3A55)">🌸</div>
+          <div class="ev-overlay"></div>
+          <div class="ev-content">
+            <div class="ev-icon-badge">🌸</div>
+            <div class="ev-name">Arreglos Florales</div>
+            <div class="ev-desc">Composiciones únicas elaboradas con amor</div>
+            <span class="ev-arrow">→</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MATERIALES -->
+<section class="materiales" id="materiales">
+  <div class="mat-inner">
+    <div class="sec-head reveal">
+      <div>
+        <div class="sec-tag">Materiales premium</div>
+        <h2 class="sec-title">Arte en cada<br><em>material</em></h2>
+      </div>
+    </div>
+    <div class="mat-grid">
+      <div class="mat-card mat-or reveal">
+        <div class="mat-deco"></div><div class="mat-deco2"></div>
+        <span class="mat-icon">💎</span>
+        <div class="mat-title">Acrílico</div>
+        <div class="mat-desc">Piezas elegantes y modernas con acabado brillante de alta calidad. Perfecto para recordatorios y detalles decorativos.</div>
+        <div class="mat-items">
+          <div class="mat-item">Llaveros en acrílico</div>
+          <div class="mat-item">Portaretratos</div>
+          <div class="mat-item">Recordatorios grabados</div>
+          <div class="mat-item">Figuras decorativas</div>
+        </div>
+      </div>
+      <div class="mat-card mat-dk reveal reveal-delay-1">
+        <div class="mat-deco"></div><div class="mat-deco2"></div>
+        <span class="mat-icon">📦</span>
+        <div class="mat-title">MDF</div>
+        <div class="mat-desc">Versátil y resistente, ideal para detalles decorativos con grabado y corte de precisión. Amplia variedad de posibilidades.</div>
+        <div class="mat-items">
+          <div class="mat-item">Cajas decorativas</div>
+          <div class="mat-item">Marcos personalizados</div>
+          <div class="mat-item">Letreros y nombres</div>
+          <div class="mat-item">Souvenirs</div>
+        </div>
+      </div>
+      <div class="mat-card mat-mn reveal reveal-delay-2">
+        <div class="mat-deco"></div><div class="mat-deco2"></div>
+        <span class="mat-icon">🌿</span>
+        <div class="mat-title">Madera</div>
+        <div class="mat-desc">Calidez natural con grabados artesanales personalizados. Cada pieza tiene su propia textura y personalidad única.</div>
+        <div class="mat-items">
+          <div class="mat-item">Grabado artesanal</div>
+          <div class="mat-item">Portafotografías</div>
+          <div class="mat-item">Detalles rústicos</div>
+          <div class="mat-item">Piezas decorativas</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESO -->
+<section class="proceso" id="proceso">
+  <div class="proc-inner">
+    <div class="text-center reveal" style="text-align:center">
+      <div class="sec-tag" style="display:inline-block">¿Cómo pedir?</div>
+      <h2 class="sec-title" style="margin-top:.8rem">Tu detalle en <em>4 pasos</em><br>simples</h2>
+    </div>
+    <div class="proc-grid">
+      <div class="proc-connector"></div>
+      <div class="proc-card reveal"><div class="proc-num">1</div><div class="proc-title">Escríbenos</div><div class="proc-desc">Contáctanos por WhatsApp o redes sociales y cuéntanos qué detalle necesitas.</div></div>
+      <div class="proc-card reveal reveal-delay-1"><div class="proc-num">2</div><div class="proc-title">Diseñamos juntos</div><div class="proc-desc">Te enviamos el diseño personalizado para tu aprobación previa sin costo adicional.</div></div>
+      <div class="proc-card reveal reveal-delay-2"><div class="proc-num mn">3</div><div class="proc-title">Producimos</div><div class="proc-desc">Una vez aprobado el diseño, elaboramos tu pedido con mucho amor y dedicación.</div></div>
+      <div class="proc-card reveal reveal-delay-3"><div class="proc-num mn">4</div><div class="proc-title">¡Lo recibes!</div><div class="proc-desc">Coordinamos la entrega o envío para que tu detalle llegue perfecto a tiempo.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- SOCIAL SECTION -->
+<section class="social" id="social">
+  <div class="social-inner">
+    <div class="sec-head">
+      <div class="reveal">
+        <div class="sec-tag">Nuestras redes sociales</div>
+        <h2 class="sec-title">Síguenos y descubre<br><em>nuestro trabajo</em></h2>
+        <p class="social-desc">Explorá nuestras redes sociales para ver los últimos diseños, novedades y el contenido que publicamos cada día.</p>
+      </div>
+    </div>
+    <div class="social-platforms reveal">
+      <button class="plat-btn fb" data-plat="facebook">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+        Facebook · @DRoselia6
+      </button>
+      <button class="plat-btn ig" data-plat="instagram">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+        Instagram · @droseliaof
+      </button>
+      <button class="plat-btn tt" data-plat="tiktok">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.32 6.32 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V9.01a8.16 8.16 0 0 0 4.77 1.52V7.08a4.85 4.85 0 0 1-1-.39z"/></svg>
+        TikTok · @droseliaof
+      </button>
+    </div>
+
+    <!-- Facebook mosaic -->
+    <div class="social-mosaic" id="mosaic-facebook">
+      <div class="mosaic-header">
+        <div class="mosaic-profile">
+          <div class="mosaic-avatar" style="background:#1877F2;font-size:1.5rem">📘</div>
+          <div>
+            <div class="mosaic-name">D'Rosselia</div>
+            <div class="mosaic-handle">facebook.com/DRoselia6</div>
+          </div>
+        </div>
+        <a class="mosaic-follow" href="https://www.facebook.com/DRoselia6" target="_blank" style="background:#1877F2;color:white">👍 Seguir en Facebook</a>
+      </div>
+      <div class="mosaic-grid fb-grid" id="fbGrid"></div>
+      <div class="mosaic-cta"><a href="https://www.facebook.com/DRoselia6" target="_blank">Ver todas las publicaciones en Facebook →</a></div>
+    </div>
+
+    <!-- Instagram mosaic -->
+    <div class="social-mosaic" id="mosaic-instagram">
+      <div class="mosaic-header">
+        <div class="mosaic-profile">
+          <div class="mosaic-avatar" style="background:linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888);font-size:1.5rem">📸</div>
+          <div>
+            <div class="mosaic-name">droseliaof</div>
+            <div class="mosaic-handle">instagram.com/droseliaof</div>
+          </div>
+        </div>
+        <a class="mosaic-follow" href="https://www.instagram.com/droseliaof/" target="_blank" style="background:linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888);color:white">Seguir en Instagram</a>
+      </div>
+      <div class="mosaic-grid" id="igGrid"></div>
+      <div class="mosaic-cta"><a href="https://www.instagram.com/droseliaof/" target="_blank">Ver más en Instagram →</a></div>
+    </div>
+
+    <!-- TikTok mosaic -->
+    <div class="social-mosaic" id="mosaic-tiktok">
+      <div class="mosaic-header">
+        <div class="mosaic-profile">
+          <div class="mosaic-avatar" style="background:#010101;font-size:1.5rem">🎵</div>
+          <div>
+            <div class="mosaic-name">@droseliaof</div>
+            <div class="mosaic-handle">tiktok.com/@droseliaof</div>
+          </div>
+        </div>
+        <a class="mosaic-follow" href="https://www.tiktok.com/@droseliaof" target="_blank" style="background:#FE2C55;color:white">Seguir en TikTok</a>
+      </div>
+      <div class="mosaic-grid" id="ttGrid"></div>
+      <div class="mosaic-cta"><a href="https://www.tiktok.com/@droseliaof" target="_blank">Ver más videos en TikTok →</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- STRIP CTA -->
+<div class="strip">
+  <div class="strip-inner">
+    <div class="strip-text">
+      <div class="strip-title">¿Listo para tu detalle<br>personalizado? ❤️</div>
+      <div class="strip-sub">Pedidos 100% online · Atendemos desde Cajamarca a todo el Perú</div>
+    </div>
+    <a href="https://wa.me/51951687514" class="strip-cta" target="_blank">💬 Escribir al WhatsApp</a>
+  </div>
+</div>
+
+<!-- CONTACTO -->
+<section class="contacto" id="contacto">
+  <div class="cont-inner">
+    <div class="cont-left reveal">
+      <div class="sec-tag">Contáctanos</div>
+      <h2 class="sec-title" style="color:white">Hablemos y<br><em style="color:var(--or)">hagámoslo realidad</em></h2>
+      <p>Estamos listos para crear el detalle perfecto para ti. Escríbenos y en breve te atendemos con mucho amor.</p>
+      <div class="cont-channels">
+        <a href="https://wa.me/51951687514" class="cont-ch" target="_blank">
+          <div class="cont-ch-icon">💬</div>
+          <div class="cont-ch-info"><label>WhatsApp principal</label><span>+51 951 687 514</span></div>
+        </a>
+        <a href="https://wa.me/51957404347" class="cont-ch" target="_blank">
+          <div class="cont-ch-icon">📱</div>
+          <div class="cont-ch-info"><label>WhatsApp secundario</label><span>+51 957 404 347</span></div>
+        </a>
+        <a href="mailto:droseliaof@gmail.com" class="cont-ch" target="_blank">
+          <div class="cont-ch-icon" style="background:var(--mn)">✉️</div>
+          <div class="cont-ch-info"><label>Correo electrónico</label><span>droseliaof@gmail.com</span></div>
+        </a>
+      </div>
+    </div>
+    <div class="cont-right reveal reveal-delay-2">
+      <div class="socials-grid">
+        <a href="https://www.facebook.com/DRoselia6" class="soc-card fb" target="_blank">
+          <div class="soc-icon">📘</div>
+          <div class="soc-name">Facebook</div>
+          <div class="soc-handle">@DRoselia6</div>
+          <div class="soc-arrow">→</div>
+        </a>
+        <a href="https://www.instagram.com/droseliaof/" class="soc-card ig" target="_blank">
+          <div class="soc-icon">📸</div>
+          <div class="soc-name">Instagram</div>
+          <div class="soc-handle">@droseliaof</div>
+          <div class="soc-arrow">→</div>
+        </a>
+        <a href="https://www.tiktok.com/@droseliaof" class="soc-card tt" target="_blank">
+          <div class="soc-icon">🎵</div>
+          <div class="soc-name">TikTok</div>
+          <div class="soc-handle">@droseliaof</div>
+          <div class="soc-arrow">→</div>
+        </a>
+        <a href="mailto:droseliaof@gmail.com" class="soc-card em" target="_blank">
+          <div class="soc-icon">✉️</div>
+          <div class="soc-name">Email</div>
+          <div class="soc-handle">droseliaof@gmail.com</div>
+          <div class="soc-arrow">→</div>
+        </a>
+      </div>
+      <div class="loc-card">
+        <div class="loc-pin">📍</div>
+        <div class="loc-info">
+          <label>Ubicación</label>
+          <span>Cajamarca, Perú</span>
+          <p>Atendemos pedidos 100% online a todo el Perú</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2025 <strong>D'Rosselia</strong> – Detalles que Enamoran · Cajamarca, Perú · Elaborado con ❤️ para cada cliente especial</p>
+</footer>
+
+<!-- WA FLOAT -->
+<a href="https://wa.me/51951687514" class="wa-float" target="_blank">
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+</a>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox">
+  <div class="lb-content">
+    <button class="lb-close" id="lbClose">✕</button>
+    <span class="lb-emoji" id="lbEmoji">🎁</span>
+    <div class="lb-title" id="lbTitle">Producto</div>
+    <div class="lb-desc" id="lbDesc">Descripción</div>
+    <a href="https://wa.me/51951687514" class="lb-cta" id="lbCta" target="_blank">
+      💬 Pedir este detalle
+    </a>
+  </div>
+</div>
+
+<script>
+// Custom cursor
+const dot = document.getElementById('cursorDot');
+const ring = document.getElementById('cursorRing');
+let mx=0,my=0,rx=0,ry=0;
+document.addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY;dot.style.left=mx+'px';dot.style.top=my+'px'});
+function animRing(){rx+=(mx-rx)*.12;ry+=(my-ry)*.12;ring.style.left=rx+'px';ring.style.top=ry+'px';requestAnimationFrame(animRing)}
+animRing();
+document.querySelectorAll('a,button,.prod-card,.ev-card,.masonry-item,.mosaic-post').forEach(el=>{
+  el.addEventListener('mouseenter',()=>document.getElementById('ring').classList.add('hover'));
+  el.addEventListener('mouseleave',()=>document.getElementById('ring').classList.remove('hover'));
+});
+
+// Nav scroll
+const nav=document.getElementById('mainNav');
+window.addEventListener('scroll',()=>{nav.classList.toggle('scrolled',window.scrollY>60)});
+
+// Hero BG tiles
+const tiles=[['☕','🎁','💐','🏷️','👕','🎂','💎','🌸','🖱️','🍶','🛏️','🗝️','⛪','🎓','👑','📦','🌿','💌','🎀','🎊','💝','🧢','✨','🎈']];
+const bg=document.getElementById('heroBg');
+for(let i=0;i<24;i++){const d=document.createElement('div');d.style.cssText='display:flex;align-items:center;justify-content:center;font-size:1.8rem';d.textContent=tiles[0][i%tiles[0].length];bg.appendChild(d)}
+
+// Reveal on scroll
+const revealEls=document.querySelectorAll('.reveal');
+const obs=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('on')})},{threshold:.12});
+revealEls.forEach(el=>obs.observe(el));
+
+// Category tabs
+const tabs=document.querySelectorAll('.cat-tab');
+const cards=document.querySelectorAll('#prodGrid .prod-card');
+tabs.forEach(tab=>{
+  tab.addEventListener('click',()=>{
+    tabs.forEach(t=>t.classList.remove('active'));
+    tab.classList.add('active');
+    const cat=tab.dataset.cat;
+    cards.forEach(card=>{
+      const show=cat==='todos'||card.dataset.cat===cat;
+      card.style.opacity=show?'1':'0.25';
+      card.style.transform=show?'':'scale(0.95)';
+    });
+  });
+});
+
+// Product lightbox
+cards.forEach(card=>{
+  card.addEventListener('click',()=>{
+    document.getElementById('lbEmoji').textContent=card.dataset.emoji||'🎁';
+    document.getElementById('lbTitle').textContent=card.dataset.name||'Producto';
+    document.getElementById('lbDesc').textContent=card.dataset.desc||'';
+    const msg=encodeURIComponent('Hola D\'Rosselia! Me interesa: '+card.dataset.name+'. ¿Pueden darme más información?');
+    document.getElementById('lbCta').href='https://wa.me/51951687514?text='+msg;
+    document.getElementById('lightbox').classList.add('open');
+  });
+});
+document.getElementById('lbClose').addEventListener('click',()=>document.getElementById('lightbox').classList.remove('open'));
+document.getElementById('lightbox').addEventListener('click',e=>{if(e.target===e.currentTarget)e.currentTarget.classList.remove('open')});
+
+// Masonry gallery
+const galleryItems=[
+  {emoji:'☕',label:'Taza personalizada',h:220,bg:'linear-gradient(135deg,#FDE8DC,#F5C5A0)'},
+  {emoji:'🌸',label:'Arreglo floral',h:300,bg:'linear-gradient(135deg,#F9E0F0,#F0B8E0)'},
+  {emoji:'🏷️',label:'Lanyards',h:180,bg:'linear-gradient(135deg,#D4F3E9,#A0E4CC)'},
+  {emoji:'👕',label:'Polo sublimado',h:260,bg:'linear-gradient(135deg,#E8F0FD,#B8CFF5)'},
+  {emoji:'💎',label:'En acrílico',h:200,bg:'linear-gradient(135deg,#EBF5FB,#B8D8ED)'},
+  {emoji:'🎂',label:'Detalle cumpleaños',h:320,bg:'linear-gradient(135deg,#FDE8DC,#F7C4A8)'},
+  {emoji:'🗝️',label:'Llavero personalizado',h:180,bg:'linear-gradient(135deg,#F3F3D4,#E0E0A0)'},
+  {emoji:'🛏️',label:'Almohada foto',h:240,bg:'linear-gradient(135deg,#F9D4F3,#E8A8E8)'},
+  {emoji:'🪵',label:'En madera',h:200,bg:'linear-gradient(135deg,#F5EDE0,#E0C8A0)'},
+  {emoji:'🎓',label:'Recordatorio promoción',h:280,bg:'linear-gradient(135deg,#D4EDF3,#A0CCD8)'},
+  {emoji:'🖱️',label:'Pad mouse',h:190,bg:'linear-gradient(135deg,#E8D4F3,#C8A0E8)'},
+  {emoji:'💐',label:'Bouquet especial',h:250,bg:'linear-gradient(135deg,#F3D4D4,#E8A0A0)'},
+];
+const masonry=document.getElementById('masonryGrid');
+galleryItems.forEach((item,i)=>{
+  const el=document.createElement('div');
+  el.className='masonry-item';
+  el.innerHTML=`<div class="masonry-img"><div class="emoji-art" style="height:${item.h}px;background:${item.bg};flex-direction:column;gap:.5rem"><span style="font-size:${item.h>220?'4rem':'3rem'}">${item.emoji}</span><span style="font-size:.82rem;font-weight:600;color:rgba(30,22,18,.6)">${item.label}</span></div></div><div class="masonry-hover"><span class="masonry-hover-icon">🔍</span></div>`;
+  masonry.appendChild(el);
+});
+
+// Social platforms - post data
+const socialData={
+  facebook:[
+    {emoji:'☕',label:'Tazas nuevas!',likes:'47',comments:'12',bg:'linear-gradient(135deg,#FDE8DC,#F5C5A0)',big:true},
+    {emoji:'🌸',label:'Arreglo especial',likes:'89',comments:'23',bg:'linear-gradient(135deg,#F9D4F3,#E8A8E8)'},
+    {emoji:'🎓',label:'Recordatorios',likes:'34',comments:'8',bg:'linear-gradient(135deg,#D4EDF3,#A0CCD8)'},
+    {emoji:'👑',label:'15 años',likes:'115',comments:'31',bg:'linear-gradient(135deg,#EBD4F3,#C8A0E8)'},
+    {emoji:'💎',label:'Acrílico',likes:'56',comments:'14',bg:'linear-gradient(135deg,#EBF5FB,#B8D8ED)'},
+    {emoji:'🎂',label:'Cumpleaños',likes:'78',comments:'19',bg:'linear-gradient(135deg,#FDE8DC,#F7C4A8)'},
+    {emoji:'🏷️',label:'Lanyards',likes:'42',comments:'9',bg:'linear-gradient(135deg,#D4F3E9,#A0E4CC)'},
+    {emoji:'🖱️',label:'Pad mouse',likes:'33',comments:'6',bg:'linear-gradient(135deg,#E8D4F3,#C8A0E8)'},
+    {emoji:'🌿',label:'En madera',likes:'61',comments:'17',bg:'linear-gradient(135deg,#F5EDE0,#E0C8A0)'},
+  ],
+  instagram:[
+    {emoji:'💐',label:'Bouquet',likes:'203',comments:'41',bg:'linear-gradient(135deg,#F3D4D4,#E8A0A0)',big:true},
+    {emoji:'☕',label:'Taza amor',likes:'178',comments:'35',bg:'linear-gradient(135deg,#FDE8DC,#F5C5A0)'},
+    {emoji:'👕',label:'Polo custom',likes:'145',comments:'28',bg:'linear-gradient(135deg,#E8F0FD,#B8CFF5)'},
+    {emoji:'🎀',label:'Set regalo',likes:'234',comments:'52',bg:'linear-gradient(135deg,#F9E0F0,#F0B8E0)'},
+    {emoji:'💎',label:'Acrílico glam',likes:'167',comments:'39',bg:'linear-gradient(135deg,#EBF5FB,#B8D8ED)'},
+    {emoji:'🌸',label:'Floral spring',likes:'289',comments:'64',bg:'linear-gradient(135deg,#F9D4F3,#E8A8E8)'},
+    {emoji:'🛏️',label:'Almohada',likes:'122',comments:'27',bg:'linear-gradient(135deg,#D4EDF3,#A0CCD8)'},
+    {emoji:'🗝️',label:'Llaveros',likes:'98',comments:'18',bg:'linear-gradient(135deg,#F3F3D4,#E0E0A0)'},
+    {emoji:'🧢',label:'Gorro custom',likes:'156',comments:'33',bg:'linear-gradient(135deg,#EBD4F3,#C8A0E8)'},
+  ],
+  tiktok:[
+    {emoji:'✨',label:'Proceso sublimado',views:'5.2K',likes:'430',bg:'linear-gradient(135deg,#1A1A2E,#16213E)',big:true,dark:true},
+    {emoji:'🌸',label:'Arreglo floral',views:'3.8K',likes:'312',bg:'linear-gradient(135deg,#2E1A2E,#3E162E)',dark:true},
+    {emoji:'☕',label:'Tazas pack',views:'7.1K',likes:'589',bg:'linear-gradient(135deg,#2E1A0E,#3E260E)',dark:true},
+    {emoji:'💐',label:'Bouquet proceso',views:'4.5K',likes:'378',bg:'linear-gradient(135deg,#1A2E1A,#162E26)',dark:true},
+    {emoji:'🎓',label:'Recordatorio',views:'2.9K',likes:'234',bg:'linear-gradient(135deg,#1A1A2E,#0E1A3E)',dark:true},
+    {emoji:'💎',label:'Acrílico cut',views:'6.3K',likes:'512',bg:'linear-gradient(135deg,#2E2E1A,#3E3E0E)',dark:true},
+    {emoji:'👕',label:'Polo design',views:'4.1K',likes:'345',bg:'linear-gradient(135deg,#1A2E2E,#0E3E3E)',dark:true},
+    {emoji:'🎂',label:'Detalle bday',views:'8.7K',likes:'713',bg:'linear-gradient(135deg,#2E1A1A,#3E0E0E)',dark:true},
+    {emoji:'🏷️',label:'Lanyard reveal',views:'3.2K',likes:'267',bg:'linear-gradient(135deg,#1A2A1A,#0E3A1A)',dark:true},
+  ]
+};
+
+function buildMosaic(gridId,posts,platform){
+  const grid=document.getElementById(gridId);
+  grid.innerHTML='';
+  posts.forEach((p,i)=>{
+    const isBig=p.big&&i===0;
+    const div=document.createElement('div');
+    div.className='mosaic-post'+(isBig?' post-big':'');
+    const stat=platform==='tiktok'?`<span>▶ ${p.views}</span><span>❤ ${p.likes}</span>`:`<span>❤ ${p.likes}</span><span>💬 ${p.comments}</span>`;
+    div.innerHTML=`<div class="mosaic-post-inner" style="background:${p.bg};height:100%;min-height:${isBig?'300px':'150px'}"><span style="font-size:${isBig?'4rem':'2.5rem'}">${p.emoji}</span><div class="mosaic-post-hover">${stat}</div></div>`;
+    div.addEventListener('click',()=>{
+      const urls={facebook:'https://www.facebook.com/DRoselia6',instagram:'https://www.instagram.com/droseliaof/',tiktok:'https://www.tiktok.com/@droseliaof'};
+      window.open(urls[platform],'_blank');
+    });
+    grid.appendChild(div);
+  });
+}
+
+buildMosaic('fbGrid',socialData.facebook,'facebook');
+buildMosaic('igGrid',socialData.instagram,'instagram');
+buildMosaic('ttGrid',socialData.tiktok,'tiktok');
+
+// Platform toggle
+document.querySelectorAll('.plat-btn').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    const plat=btn.dataset.plat;
+    // Toggle: if already active, close it
+    const mosaic=document.getElementById('mosaic-'+plat);
+    const isOpen=mosaic.classList.contains('show');
+    // Close all
+    document.querySelectorAll('.social-mosaic').forEach(m=>m.classList.remove('show'));
+    document.querySelectorAll('.plat-btn').forEach(b=>b.classList.remove('active'));
+    // Open if wasn't open
+    if(!isOpen){
+      mosaic.classList.add('show');
+      btn.classList.add('active');
+      setTimeout(()=>mosaic.scrollIntoView({behavior:'smooth',block:'nearest'}),100);
+    }
+  });
+});
+
+// Event cards lightbox
+document.querySelectorAll('.ev-card').forEach(card=>{
+  card.addEventListener('click',()=>{
+    document.getElementById('lbEmoji').textContent=card.dataset.evemoji||'🎉';
+    document.getElementById('lbTitle').textContent=card.dataset.ev||'Evento';
+    document.getElementById('lbDesc').textContent=card.dataset.evdesc||'';
+    const msg=encodeURIComponent('Hola D\'Rosselia! Necesito detalles para: '+card.dataset.ev+'. ¿Pueden ayudarme?');
+    document.getElementById('lbCta').href='https://wa.me/51951687514?text='+msg;
+    document.getElementById('lightbox').classList.add('open');
+  });
+});
+</script>
+</body>
+</html>

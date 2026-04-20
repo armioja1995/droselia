@@ -1,0 +1,13 @@
+@if (lightboxServicio.visible()) {
+  <div class="lightbox" (click)="cerrarSiFondo($event)">
+    <div class="lb-contenido">
+      <button class="lb-cerrar" (click)="lightboxServicio.cerrar()">✕</button>
+      <span class="lb-emoji">{{ lightboxServicio.datos().emoji }}</span>
+      <div class="lb-titulo">{{ lightboxServicio.datos().titulo }}</div>
+      <div class="lb-descripcion">{{ lightboxServicio.datos().descripcion }}</div>
+      <a [href]="lightboxServicio.datos().enlaceWhatsApp" class="lb-cta" target="_blank" rel="noopener noreferrer">
+        💬 Pedir este detalle
+      </a>
+    </div>
+  </div>
+}

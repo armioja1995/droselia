@@ -1,0 +1,40 @@
+.barra-progreso {
+  position: fixed;
+  top: 0; left: 0;
+  height: 3px;
+  background: linear-gradient(to right, var(--or), var(--mn));
+  z-index: 9999;
+  transition: width 0.1s linear;
+  border-radius: 0 2px 2px 0;
+}
+
+.volver-arriba {
+  position: fixed;
+  bottom: 6rem; right: 2rem;
+  z-index: 399;
+  width: 44px; height: 44px;
+  background: var(--or);
+  color: white;
+  border: none;
+  border-radius: 50%;
+  font-size: 1.1rem;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 4px 16px rgba(245,133,74,.4);
+  transition: all 0.3s;
+  opacity: 0;
+  transform: translateY(12px);
+  pointer-events: none;
+
+  &.visible {
+    opacity: 1;
+    transform: translateY(0);
+    pointer-events: all;
+  }
+
+  &:hover {
+    background: var(--or2);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 24px rgba(245,133,74,.5);
+  }
+}

@@ -1,0 +1,26 @@
+<!-- Scroll progress bar -->
+<div class="barra-progreso" [style.width.%]="progresoScroll()"></div>
+
+<app-cursor></app-cursor>
+<app-navegacion></app-navegacion>
+
+<main>
+  <app-hero></app-hero>
+  <app-productos></app-productos>
+  <app-galeria></app-galeria>
+  <app-eventos></app-eventos>
+  <app-materiales></app-materiales>
+  <app-proceso></app-proceso>
+  <app-social></app-social>
+  <app-franja-cta></app-franja-cta>
+  <app-contacto></app-contacto>
+</main>
+
+<app-pie-pagina></app-pie-pagina>
+<app-flotante-whatsapp></app-flotante-whatsapp>
+<app-lightbox></app-lightbox>
+
+<!-- Back to top -->
+<button class="volver-arriba" [class.visible]="mostrarVolverArriba()" (click)="volverArriba()" aria-label="Volver arriba">
+  ↑
+</button>

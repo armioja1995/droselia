@@ -1,0 +1,18 @@
+<section class="proceso" id="proceso">
+  <div class="proc-interno">
+    <div class="proc-cabecera revelar">
+      <div class="sec-etiqueta">¿Cómo pedir?</div>
+      <h2 class="sec-titulo">Tu detalle en <em>4 pasos</em><br>simples</h2>
+    </div>
+    <div class="proc-grilla">
+      <div class="proc-conector"></div>
+      @for (paso of pasos; track paso.numero) {
+        <div class="proc-tarjeta revelar">
+          <div class="proc-numero" [class.verde]="paso.esVerde">{{ paso.numero }}</div>
+          <div class="proc-titulo">{{ paso.titulo }}</div>
+          <div class="proc-descripcion">{{ paso.descripcion }}</div>
+        </div>
+      }
+    </div>
+  </div>
+</section>

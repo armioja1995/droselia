@@ -1,0 +1,47 @@
+.wa-contenedor {
+  position: fixed; bottom: 2rem; right: 2rem; z-index: 400;
+  display: flex; align-items: center; gap: .75rem;
+
+  &:hover .wa-tooltip {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.wa-tooltip {
+  background: var(--dk); color: white;
+  padding: 8px 14px; border-radius: 50px;
+  font-size: .82rem; font-weight: 600;
+  white-space: nowrap;
+  opacity: 0;
+  transform: translateX(10px);
+  transition: all 0.3s;
+  pointer-events: none;
+  box-shadow: 0 4px 16px rgba(0,0,0,.25);
+
+  &::after {
+    content: '';
+    position: absolute;
+    right: -6px;
+    top: 50%;
+    transform: translateY(-50%);
+    border: 6px solid transparent;
+    border-right: 0;
+    border-left-color: var(--dk);
+  }
+}
+
+.wa-flotante {
+  width: 58px; height: 58px; background: #25D366; color: white;
+  border-radius: 50%; display: flex; align-items: center; justify-content: center;
+  text-decoration: none; box-shadow: 0 4px 24px rgba(37,211,102,.5);
+  transition: all 0.3s; animation: pulsarWa 2.5s infinite;
+  flex-shrink: 0;
+
+  &:hover { transform: scale(1.12); }
+}
+
+@keyframes pulsarWa {
+  0%, 100% { box-shadow: 0 4px 24px rgba(37,211,102,.5); }
+  50%       { box-shadow: 0 4px 40px rgba(37,211,102,.75); }
+}

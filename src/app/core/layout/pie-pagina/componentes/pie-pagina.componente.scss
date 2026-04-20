@@ -1,0 +1,9 @@
+footer {
+  background: var(--dk);
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  padding: 3rem 5%;
+  text-align: center;
+
+  p { color: rgba(255, 255, 255, 0.35); font-size: 0.82rem; }
+  strong { color: var(--or); }
+}

@@ -1,0 +1,73 @@
+.materiales { background: white; padding: 100px 0; }
+.mat-interno { max-width: 1400px; margin: 0 auto; padding: 0 5%; }
+
+.sec-cabecera { display: flex; align-items: flex-end; justify-content: space-between; margin-bottom: 3.5rem; flex-wrap: wrap; gap: 1rem; }
+.sec-etiqueta { display: inline-block; background: var(--or3); color: var(--or2); font-size: .7rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; padding: 6px 16px; border-radius: 50px; margin-bottom: .8rem; }
+.sec-titulo { font-family: 'Cormorant Garamond',serif; font-size: clamp(2.2rem,4vw,3.5rem); line-height: 1.1; font-weight: 600; color: var(--dk); em { font-style: italic; color: var(--or); } }
+
+.mat-grilla { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 1.5rem; margin-top: 3rem; }
+
+.mat-tarjeta {
+  border-radius: var(--r2);
+  padding: 3rem 2.5rem;
+  position: relative;
+  overflow: hidden;
+  transition: all .35s;
+  cursor: default;
+
+  &:hover { transform: translateY(-5px); }
+}
+
+/* Gradient backgrounds */
+.mat-naranja { background: linear-gradient(135deg, #F5854A 0%, #F7A06C 100%); }
+.mat-oscuro  { background: linear-gradient(135deg, #2C1A0E 0%, #5C3D28 100%); }
+.mat-verde   { background: linear-gradient(135deg, #4ECBA0 0%, #78DDB9 100%); }
+
+/* Decorative circles */
+.mat-deco  { position: absolute; top: -40px; right: -40px; width: 180px; height: 180px; border-radius: 50%; background: rgba(255,255,255,.1); }
+.mat-deco2 { position: absolute; bottom: -60px; left: -30px; width: 220px; height: 220px; border-radius: 50%; background: rgba(255,255,255,.05); }
+
+.mat-icono { font-size: 3.5rem; margin-bottom: 1.5rem; display: block; position: relative; }
+
+.mat-titulo {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 2rem;
+  color: white;
+  font-weight: 700;
+  margin-bottom: .8rem;
+  position: relative;
+}
+
+.mat-descripcion {
+  color: rgba(255,255,255,.75);
+  font-size: .9rem;
+  line-height: 1.7;
+  position: relative;
+}
+
+.mat-items {
+  margin-top: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: .5rem;
+  position: relative;
+}
+
+.mat-item {
+  display: flex;
+  align-items: center;
+  gap: .7rem;
+  color: rgba(255,255,255,.85);
+  font-size: .85rem;
+
+  &::before {
+    content: '';
+    width: 5px; height: 5px;
+    background: rgba(255,255,255,.6);
+    border-radius: 50%;
+    flex-shrink: 0;
+  }
+}
+
+@media (max-width: 900px) { .mat-grilla { grid-template-columns: 1fr; } }
+@media (max-width: 640px) { .materiales { padding: 60px 4%; } .mat-interno { padding: 0 4%; } .mat-tarjeta { padding: 2rem 1.5rem; } }

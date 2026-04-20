@@ -1,0 +1,26 @@
+<!-- Scroll progress bar -->
+<div class="barra-progreso" [style.width.%]="progresoScroll()"></div>
+
+<app-cursor />
+<app-navegacion />
+
+<main>
+  <app-hero />
+  <app-productos />
+  <app-materiales />
+  <app-galeria />
+  <app-eventos />
+  <app-social />
+  <app-proceso />
+  <app-franja-cta />
+  <app-contacto />
+</main>
+
+<app-pie-pagina />
+<app-flotante-whatsapp />
+<app-lightbox />
+
+<!-- Back to top -->
+<button class="volver-arriba" [class.visible]="mostrarVolverArriba()" (click)="volverArriba()" aria-label="Volver arriba">
+  ↑
+</button>

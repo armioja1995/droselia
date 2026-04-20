@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(xargs wc *)"
+    ],
+    "additionalDirectories": [
+      "C:\\Users\\DEVAR\\.claude\\projects\\d--DEV-droselia"
+    ]
+  }
+}

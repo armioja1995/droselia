@@ -1,0 +1,26 @@
+<section class="galeria" id="galeria">
+  <div class="galeria-interna">
+    <div class="sec-cabecera">
+      <div class="revelar">
+        <div class="sec-etiqueta">Galería de trabajos</div>
+        <h2 class="sec-titulo">Nuestra <em>colección</em><br>de detalles</h2>
+      </div>
+      <a href="https://www.instagram.com/droseliaof/" class="ver-todo" target="_blank" rel="noopener noreferrer">Ver Instagram →</a>
+    </div>
+    <div class="masoneria">
+      @for (elemento of elementos; track elemento.etiqueta; let i = $index) {
+        <div class="masoneria-item revelar"
+             [class.retraso-1]="i % 4 === 0"
+             [class.retraso-2]="i % 4 === 1"
+             [class.retraso-3]="i % 4 === 2"
+             [class.retraso-4]="i % 4 === 3">
+          <div class="masoneria-imagen" [style.height.px]="elemento.altura" [style.background]="elemento.fondo">
+            <span class="masoneria-emoji" [style.fontSize]="elemento.altura > 220 ? '4rem' : '3rem'">{{ elemento.emoji }}</span>
+            <span class="masoneria-etiqueta">{{ elemento.etiqueta }}</span>
+          </div>
+          <div class="masoneria-hover"><span>🔍</span></div>
+        </div>
+      }
+    </div>
+  </div>
+</section>

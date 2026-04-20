@@ -1,0 +1,29 @@
+.cursor-punto,
+.cursor-anillo {
+  position: fixed;
+  pointer-events: none;
+  z-index: 9999;
+  mix-blend-mode: difference;
+  transform: translate(-50%, -50%);
+}
+
+.cursor-punto {
+  width: 8px;
+  height: 8px;
+  background: white;
+  border-radius: 50%;
+}
+
+.cursor-anillo {
+  width: 36px;
+  height: 36px;
+  border: 1.5px solid rgba(255, 255, 255, 0.7);
+  border-radius: 50%;
+  transition: width 0.2s, height 0.2s, opacity 0.2s;
+  z-index: 9998;
+
+  &.hover {
+    width: 56px;
+    height: 56px;
+  }
+}

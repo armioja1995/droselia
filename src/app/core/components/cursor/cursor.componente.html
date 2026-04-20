@@ -1,0 +1,11 @@
+<div
+  class="cursor-punto"
+  [style.left.px]="cursorServicio.posicionX()"
+  [style.top.px]="cursorServicio.posicionY()"
+></div>
+<div
+  class="cursor-anillo"
+  [class.hover]="cursorServicio.estaHover()"
+  [style.left.px]="cursorServicio.anilloXSignal()"
+  [style.top.px]="cursorServicio.anilloYSignal()"
+></div>

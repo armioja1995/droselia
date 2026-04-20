@@ -1,0 +1,63 @@
+.lightbox {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.92);
+  z-index: 999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  backdrop-filter: blur(8px);
+}
+
+.lb-contenido {
+  background: var(--dk2);
+  border-radius: var(--r2);
+  padding: 3rem;
+  max-width: 500px;
+  width: 90%;
+  text-align: center;
+  position: relative;
+  animation: entradaLb 0.3s ease;
+}
+
+@keyframes entradaLb {
+  from { transform: scale(0.9); opacity: 0; }
+  to   { transform: scale(1);   opacity: 1; }
+}
+
+.lb-cerrar {
+  position: absolute;
+  top: 1rem; right: 1.2rem;
+  background: none; border: none;
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 1.5rem; cursor: pointer;
+  transition: color 0.2s;
+  &:hover { color: white; }
+}
+
+.lb-emoji {
+  font-size: 5rem;
+  margin-bottom: 1rem;
+  display: block;
+}
+
+.lb-titulo {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 2rem; color: white;
+  font-weight: 700; margin-bottom: 0.5rem;
+}
+
+.lb-descripcion {
+  color: rgba(255, 255, 255, 0.55);
+  font-size: 0.9rem; line-height: 1.7;
+}
+
+.lb-cta {
+  margin-top: 1.5rem;
+  display: inline-flex; align-items: center; gap: 8px;
+  background: var(--or); color: white;
+  padding: 12px 26px; border-radius: 50px;
+  text-decoration: none; font-weight: 600;
+  transition: all 0.3s;
+  &:hover { background: var(--or2); }
+}

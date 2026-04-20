@@ -1,0 +1,40 @@
+<section class="catalogo" id="showcase">
+  <div class="catalogo-interno">
+    <div class="sec-cabecera">
+      <div class="revelar">
+        <div class="sec-etiqueta">Catálogo de productos</div>
+        <h2 class="sec-titulo">Todo lo que puedes<br><em>personalizar</em></h2>
+      </div>
+      <a href="https://wa.me/51951687514" class="ver-todo revelar" target="_blank" rel="noopener noreferrer">Pedir cotización →</a>
+    </div>
+    <div class="filtros revelar">
+      @for (cat of categorias; track cat.clave) {
+        <div class="filtro" [class.activo]="productosServicio.categoriaActiva() === cat.clave" (click)="productosServicio.seleccionarCategoria(cat.clave)">
+          {{ cat.etiqueta }}
+        </div>
+      }
+    </div>
+    <div class="grilla-productos">
+      @for (producto of productosServicio.productos(); track producto.nombre; let i = $index) {
+        <div class="tarjeta-producto revelar"
+             [class.retraso-1]="i % 4 === 0"
+             [class.retraso-2]="i % 4 === 1"
+             [class.retraso-3]="i % 4 === 2"
+             [class.retraso-4]="i % 4 === 3"
+             [class.destacada]="producto.esDestacado"
+             [class.oculta]="!productosServicio.estaVisible(producto)"
+             (click)="abrirDetalle(producto)">
+          <div class="prod-imagen" [style.background]="producto.fondo || ''">
+            <span>{{ producto.emoji }}</span>
+            <div class="prod-imagen-capa"><span>Ver detalle</span></div>
+          </div>
+          <div class="prod-info">
+            <div class="prod-nombre">{{ producto.nombre }}</div>
+            <div class="prod-descripcion">{{ producto.descripcion }}</div>
+            <span class="prod-insignia" [class.verde]="producto.tipoInsignia === 'verde'">{{ producto.insignia }}</span>
+          </div>
+        </div>
+      }
+    </div>
+  </div>
+</section>
